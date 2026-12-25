@@ -2,8 +2,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var sourceConventionProofFlow: TestFlow {
-        TestFlow(
+    static var sourceConventionProofFlow: Test {
+        Test(
             "semantic-source-convention-proof-matrix",
             tags: [
                 "boundaries",

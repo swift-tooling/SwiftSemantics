@@ -2,69 +2,71 @@ import TestFlows
 
 public enum SwiftSemanticsTestRuns {
     public static func all() async {
-        await TestFlowCLI.run(suite: SwiftSemanticsFlowSuite.self)
+        await TestFlowCLI.run(SwiftSemanticsFlowSuite.suite)
     }
 
     public static func fast() async {
-        await TestFlowCLI.run(suite: SwiftSemanticsFastSuite.self)
+        await TestFlowCLI.run(SwiftSemanticsFastSuite.suite)
     }
 
     public static func compiler() async {
-        await TestFlowCLI.run(suite: SwiftSemanticsCompilerSuite.self)
+        await TestFlowCLI.run(SwiftSemanticsCompilerSuite.suite)
     }
 
     public static func rename() async {
-        await TestFlowCLI.run(suite: SwiftSemanticsRenameSuite.self)
+        await TestFlowCLI.run(SwiftSemanticsRenameSuite.suite)
     }
 
     public static func validate() async {
-        await TestFlowCLI.run(suite: SwiftSemanticsValidationSuite.self)
+        await TestFlowCLI.run(SwiftSemanticsValidationSuite.suite)
     }
 
     public static func prepare() async {
-        await TestFlowCLI.run(suite: SwiftSemanticsPreparationSuite.self)
+        await TestFlowCLI.run(SwiftSemanticsPreparationSuite.suite)
     }
 
     public static func publish() async {
-        await TestFlowCLI.run(suite: SwiftSemanticsPublicationSuite.self)
+        await TestFlowCLI.run(SwiftSemanticsPublicationSuite.suite)
     }
 }
 
-private enum SwiftSemanticsFastSuite: TestFlowRegistry {
-    static let title = "SwiftSemantics fast flow tests"
-    static let flows = SwiftSemanticsFlowSuite.fastFlows
+private enum SwiftSemanticsFastSuite {
+    static let suite = TestSuite(
+        "swift-semantics-fast",
+        title: "SwiftSemantics fast flow tests",
+        tests: SwiftSemanticsFlowSuite.fastFlows
+    )
 }
 
-private enum SwiftSemanticsCompilerSuite: TestFlowRegistry {
-    static let title = "SwiftSemantics compiler flow tests"
-    static let flows = SwiftSemanticsFlowSuite.compilerFlows
+private enum SwiftSemanticsCompilerSuite {
+    static let suite = TestSuite(
+        "swift-semantics-compiler",
+        title: "SwiftSemantics compiler flow tests",
+        tests: SwiftSemanticsFlowSuite.compilerFlows
+    )
 }
 
-private enum SwiftSemanticsRenameSuite: TestFlowRegistry {
-    static let title = "SwiftSemantics rename integration flow"
-    static let flows: [TestFlow] = [
+private enum SwiftSemanticsRenameSuite {
+    static let suite = TestSuite("swift-semantics-rename", title: "SwiftSemantics rename integration flow", tests: [
         SwiftSemanticsFlowSuite.refactoringRenameFlow,
         SwiftSemanticsFlowSuite.sourceKitLSPSemanticsFlow,
-    ]
+    ])
 }
 
-private enum SwiftSemanticsValidationSuite: TestFlowRegistry {
-    static let title = "SwiftSemantics compiler validation flow"
-    static let flows: [TestFlow] = [
+private enum SwiftSemanticsValidationSuite {
+    static let suite = TestSuite("swift-semantics-validation", title: "SwiftSemantics compiler validation flow", tests: [
         SwiftSemanticsFlowSuite.refactoringCompilerValidationFlow,
-    ]
+    ])
 }
 
-private enum SwiftSemanticsPreparationSuite: TestFlowRegistry {
-    static let title = "SwiftSemantics publication preparation flow"
-    static let flows: [TestFlow] = [
+private enum SwiftSemanticsPreparationSuite {
+    static let suite = TestSuite("swift-semantics-preparation", title: "SwiftSemantics publication preparation flow", tests: [
         SwiftSemanticsFlowSuite.refactoringPublicationPreparationFlow,
-    ]
+    ])
 }
 
-private enum SwiftSemanticsPublicationSuite: TestFlowRegistry {
-    static let title = "SwiftSemantics coordinated publication flow"
-    static let flows: [TestFlow] = [
+private enum SwiftSemanticsPublicationSuite {
+    static let suite = TestSuite("swift-semantics-publication", title: "SwiftSemantics coordinated publication flow", tests: [
         SwiftSemanticsFlowSuite.refactoringPublicationExecutionFlow,
-    ]
+    ])
 }

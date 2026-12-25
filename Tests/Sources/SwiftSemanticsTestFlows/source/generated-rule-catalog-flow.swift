@@ -2,8 +2,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var generatedRuleCatalogFlow: TestFlow {
-        TestFlow(
+    static var generatedRuleCatalogFlow: Test {
+        Test(
             "generated-rule-catalog",
             tags: [
                 "catalog",

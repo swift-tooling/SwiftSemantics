@@ -2,8 +2,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var authoredRuleProofFlow: TestFlow {
-        TestFlow(
+    static var authoredRuleProofFlow: Test {
+        Test(
             "semantic-authored-rule-proof-matrix",
             tags: [
                 "boundaries",

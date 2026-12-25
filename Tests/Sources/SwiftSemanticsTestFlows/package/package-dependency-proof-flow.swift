@@ -2,8 +2,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var packageDependencyProofFlow: TestFlow {
-        TestFlow(
+    static var packageDependencyProofFlow: Test {
+        Test(
             "semantic-package-dependency-proof-matrix",
             tags: [
                 "boundaries",

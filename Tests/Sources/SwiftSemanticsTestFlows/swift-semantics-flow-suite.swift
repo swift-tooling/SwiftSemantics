@@ -1,9 +1,13 @@
 import TestFlows
 
-enum SwiftSemanticsFlowSuite: TestFlowRegistry {
-    static let title = "SwiftSemantics flow tests"
+enum SwiftSemanticsFlowSuite {
+    static let suite = TestSuite(
+        "swift-semantics",
+        title: "SwiftSemantics flow tests",
+        tests: fastFlows + compilerFlows
+    )
 
-    static let fastFlows: [TestFlow] = [
+    static let fastFlows: [Test] = [
         packageGraphFlow,
         packageRulesFlow,
         packageDependencyProofFlow,
@@ -26,7 +30,7 @@ enum SwiftSemanticsFlowSuite: TestFlowRegistry {
         refactoringRenameFlow,
     ]
 
-    static let compilerFlows: [TestFlow] = [
+    static let compilerFlows: [Test] = [
         refactoringCompilerValidationFlow,
         refactoringPublicationPreparationFlow,
         refactoringPublicationExecutionFlow,
@@ -34,6 +38,4 @@ enum SwiftSemanticsFlowSuite: TestFlowRegistry {
         sourceKitLSPSemanticsFlow,
         sourceKitLSPAdvancedSemanticsFlow,
     ]
-
-    static let flows = fastFlows + compilerFlows
 }

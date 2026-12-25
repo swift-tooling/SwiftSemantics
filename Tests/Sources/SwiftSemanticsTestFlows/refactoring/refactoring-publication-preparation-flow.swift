@@ -6,8 +6,8 @@ import TestFlows
 import Writers
 
 extension SwiftSemanticsFlowSuite {
-    static var refactoringPublicationPreparationFlow: TestFlow {
-        TestFlow("swift-refactoring-writers-preparation", tags: ["refactoring", "publication"]) {
+    static var refactoringPublicationPreparationFlow: Test {
+        Test("swift-refactoring-writers-preparation", tags: ["refactoring", "publication"]) {
             Step("capture selected sources via authorized Paths and Writers reader") {
                 let fixture = try publicationFixture()
                 defer { try? FileManager.default.removeItem(at: fixture.root) }
@@ -313,8 +313,8 @@ extension SwiftSemanticsFlowSuite {
         }
     }
 
-    static var refactoringPublicationExecutionFlow: TestFlow {
-        TestFlow("swift-refactoring-coordinated-publication", tags: ["refactoring", "publication", "rollback"]) {
+    static var refactoringPublicationExecutionFlow: Test {
+        Test("swift-refactoring-coordinated-publication", tags: ["refactoring", "publication", "rollback"]) {
             Step("publish the exact prepared plan and roll it back") {
                 let fixture = try publicationFixture()
                 defer { try? FileManager.default.removeItem(at: fixture.root) }

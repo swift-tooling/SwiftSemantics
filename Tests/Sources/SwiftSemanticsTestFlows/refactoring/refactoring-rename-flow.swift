@@ -5,8 +5,8 @@ import Schema
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var refactoringRenameFlow: TestFlow {
-        TestFlow("swift-refactoring-rename-plan", tags: ["refactoring", "rename"]) {
+    static var refactoringRenameFlow: Test {
+        Test("swift-refactoring-rename-plan", tags: ["refactoring", "rename"]) {
             Step("native rename result retains ordered typed schema and transport") {
                 let file = URL(fileURLWithPath: "/tmp/rename-schema.swift")
                 let proposal = SwiftSemanticRenameResult(documents: [

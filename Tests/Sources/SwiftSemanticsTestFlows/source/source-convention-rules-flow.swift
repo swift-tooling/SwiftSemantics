@@ -2,8 +2,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var sourceConventionRulesFlow: TestFlow {
-        TestFlow(
+    static var sourceConventionRulesFlow: Test {
+        Test(
             "source-convention-rules",
             tags: [
                 "formatting",

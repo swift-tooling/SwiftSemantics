@@ -4,8 +4,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var refactoringFlow: TestFlow {
-        TestFlow(
+    static var refactoringFlow: Test {
+        Test(
             "swift-refactoring-source-preservation",
             tags: ["swift-refactoring", "regression"]
         ) {

@@ -4,8 +4,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var lintPresentationFlow: TestFlow {
-        TestFlow(
+    static var lintPresentationFlow: Test {
+        Test(
             "semantic-lint-presentation",
             tags: [
                 "lint",

@@ -4,8 +4,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var callGraphDifferenceFlow: TestFlow {
-        TestFlow("semantic-call-graph-revision-difference", tags: ["call-graph", "difference"]) {
+    static var callGraphDifferenceFlow: Test {
+        Test("semantic-call-graph-revision-difference", tags: ["call-graph", "difference"]) {
             Step("compare canonical call site changes across captured revisions") {
                 let uri = URL(fileURLWithPath: "/tmp/semantic-call-graph-difference.swift")
                 func range(_ line: Int) -> SwiftSemanticRange {

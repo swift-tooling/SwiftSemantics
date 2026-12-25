@@ -4,8 +4,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var refactoringCompilerValidationFlow: TestFlow {
-        TestFlow("swift-refactoring-staged-compiler-validation", tags: ["refactoring", "compiler-validation"]) {
+    static var refactoringCompilerValidationFlow: Test {
+        Test("swift-refactoring-staged-compiler-validation", tags: ["refactoring", "compiler-validation"]) {
             Step("compile a complete cross-file rename in a disposable SwiftPM package") {
                 let fixture = try compilerValidationFixture()
                 let proposal = SwiftSemanticRenameResult(documents: [

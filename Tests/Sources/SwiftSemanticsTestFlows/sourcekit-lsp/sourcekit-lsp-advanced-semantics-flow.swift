@@ -3,8 +3,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var sourceKitLSPAdvancedSemanticsFlow: TestFlow {
-        TestFlow(
+    static var sourceKitLSPAdvancedSemanticsFlow: Test {
+        Test(
             "semantic-sourcekit-lsp-advanced-operations",
             tags: [
                 "call-hierarchy",

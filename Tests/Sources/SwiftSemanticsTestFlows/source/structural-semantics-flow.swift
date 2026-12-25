@@ -3,8 +3,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var structuralSemanticsFlow: TestFlow {
-        TestFlow(
+    static var structuralSemanticsFlow: Test {
+        Test(
             "semantic-source-structure",
             tags: [
                 "swift-semantics",

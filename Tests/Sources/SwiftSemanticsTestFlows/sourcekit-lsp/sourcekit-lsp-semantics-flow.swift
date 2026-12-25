@@ -4,8 +4,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var sourceKitLSPSemanticsFlow: TestFlow {
-        TestFlow(
+    static var sourceKitLSPSemanticsFlow: Test {
+        Test(
             "semantic-sourcekit-lsp-operations",
             tags: [
                 "compiler-semantics",

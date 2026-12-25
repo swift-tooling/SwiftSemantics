@@ -3,8 +3,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var packageGraphFlow: TestFlow {
-        TestFlow(
+    static var packageGraphFlow: Test {
+        Test(
             "semantic-package-graph",
             tags: [
                 "swift-semantics",

@@ -3,8 +3,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var importInventoryFlow: TestFlow {
-        TestFlow(
+    static var importInventoryFlow: Test {
+        Test(
             "semantic-import-inventory",
             tags: [
                 "swift-semantics",

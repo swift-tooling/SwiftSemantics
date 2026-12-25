@@ -2,8 +2,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var architectureProofFlow: TestFlow {
-        TestFlow(
+    static var architectureProofFlow: Test {
+        Test(
             "semantic-architecture-proof-matrix",
             tags: [
                 "architecture",

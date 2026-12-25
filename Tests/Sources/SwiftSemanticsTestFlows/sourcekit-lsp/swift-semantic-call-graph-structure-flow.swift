@@ -3,8 +3,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var callGraphStructureFlow: TestFlow {
-        TestFlow("semantic-call-graph-structure", tags: ["call-graph", "graph", "projection"]) {
+    static var callGraphStructureFlow: Test {
+        Test("semantic-call-graph-structure", tags: ["call-graph", "graph", "projection"]) {
             Step("preserve parallel call sites shared callees and recursive paths") {
                 let uri = URL(fileURLWithPath: "/tmp/semantic-call-graph-fixture.swift")
                 func point(_ line: Int) -> SwiftSemanticPosition {

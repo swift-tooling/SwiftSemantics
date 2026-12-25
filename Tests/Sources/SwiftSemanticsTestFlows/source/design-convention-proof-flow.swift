@@ -3,8 +3,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var designConventionProofFlow: TestFlow {
-        TestFlow(
+    static var designConventionProofFlow: Test {
+        Test(
             "semantic-design-convention-proof-matrix",
             tags: [
                 "api",

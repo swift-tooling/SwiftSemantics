@@ -3,8 +3,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var sourceKitLSPSessionFlow: TestFlow {
-        TestFlow(
+    static var sourceKitLSPSessionFlow: Test {
+        Test(
             "semantic-sourcekit-lsp-session",
             tags: [
                 "compiler-semantics",

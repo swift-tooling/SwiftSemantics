@@ -3,8 +3,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var designConventionRulesFlow: TestFlow {
-        TestFlow(
+    static var designConventionRulesFlow: Test {
+        Test(
             "semantic-design-convention-rules",
             tags: [
                 "api",

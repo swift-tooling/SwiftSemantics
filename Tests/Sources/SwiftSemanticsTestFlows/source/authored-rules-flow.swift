@@ -2,8 +2,8 @@ import SwiftSemantics
 import TestFlows
 
 extension SwiftSemanticsFlowSuite {
-    static var authoredRulesFlow: TestFlow {
-        TestFlow(
+    static var authoredRulesFlow: Test {
+        Test(
             "authored-rules",
             tags: [
                 "swift-semantics",
